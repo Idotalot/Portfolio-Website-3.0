@@ -5,7 +5,7 @@ import { faLinkedin, faInstagram, faGithub } from '@fortawesome/free-brands-svg-
 const Footer: React.FC = () => {
   return (
     <footer className="w-full mt-12 bg-[#0f0f0f] border-t border-gray-800 text-[#cfcfcf]">
-      <div className="max-w-5xl mx-auto px-6 px-6 py-8 flex flex-row items-center justify-between gap-4">
+      <div className="max-w-5xl mx-auto px-6 px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="text-lg md:text-md">Gerealiseerd door Jordy Perret</div>
 
         <div className="flex items-center gap-4">
