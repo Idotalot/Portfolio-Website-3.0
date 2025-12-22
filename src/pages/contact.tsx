@@ -2,11 +2,10 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import HoverText from '../components/hoverText';
 import AnimatedSection from '../components/animatedSection';
-import Typewriter from '../components/typewriter';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope, faPaperPlane, faArrowLeftLong } from "@fortawesome/free-solid-svg-icons";
+import { faPaperPlane, faArrowLeftLong } from "@fortawesome/free-solid-svg-icons";
 
-import { useForm, ValidationError } from '@formspree/react';
+import { useForm } from '@formspree/react';
 
 const Contact: React.FC = () => {
     const [state, handleSubmit] = useForm("mwkgzywk");

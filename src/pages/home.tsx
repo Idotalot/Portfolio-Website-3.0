@@ -7,7 +7,7 @@ import AnimatedSection from '../components/animatedSection'
 import Typewriter from '../components/typewriter';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 // import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
-import { faGlobe, faCode, faArrowPointer, faPlay, faArrowDown, faGears, faQuestionCircle, faArrowUp, faStop, faLightbulb, faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faGlobe, faLightbulb, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 import AudioVisualizer from '../components/audioVisualizer';
 
@@ -21,14 +21,14 @@ const Homepage: React.FC = () => {
         "vibe-coded CSS effects"
     ];
 
-    const [loaded, setLoaded] = useState(false);
-    const [showPopup, setShowPopup] = useState(true); // popup state
-    const [fadeIn, setFadeIn] = useState(false); // fade-in state
+    // const [loaded, setLoaded] = useState(false);
+    // const [showPopup, setShowPopup] = useState(true); // popup state
+    // const [fadeIn, setFadeIn] = useState(false); // fade-in state
 
-    const playSound = () => {
-        const audio = new Audio('/path-to-your-audio.mp3');
-        audio.play();
-    };
+    // const playSound = () => {
+    //     const audio = new Audio('/path-to-your-audio.mp3');
+    //     audio.play();
+    // };
 
     // Fade-in popup effect
     // useEffect(() => {
@@ -42,9 +42,9 @@ const Homepage: React.FC = () => {
     //     }
     // }, [showPopup]);
 
-    useEffect(() => {
-        setLoaded(true); // Trigger animation after component mounts
-    }, []);
+    // useEffect(() => {
+    //     setLoaded(true); // Trigger animation after component mounts
+    // }, []);
 
     return (
         <div>
