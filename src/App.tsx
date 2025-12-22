@@ -4,7 +4,8 @@ import Homepage from './pages/home.tsx';
 import About from './pages/about.tsx';
 import Contact from './pages/contact.tsx';
 import Footer from './components/footer';
-import { Analytics } from "@vercel/analytics/next"
+import NotFound from './pages/404';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (
@@ -16,7 +17,7 @@ function App() {
             <Route path="/" element={<Homepage />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path='*' element={<Homepage />} />
+            <Route path='*' element={<NotFound />} />
           </Routes>
         </main>
 
