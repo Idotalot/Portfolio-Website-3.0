@@ -64,3 +64,17 @@ body::before {
   transform: translateY(0) scale(1);
 }
 
+/* PROJECTEN card background with top fade over sourcecode.jpg */
+.projecten-bg {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.85),
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0)
+    ),
+    url("./images/sourcecode.jpg");
+  background-size: cover;
+  background-position: center;
+}
+

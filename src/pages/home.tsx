@@ -1,16 +1,15 @@
 import React, { useEffect, useState } from 'react';
-import { useTypewriter } from '../utils/TypeWriter';
-import { useScrollSpy } from "../utils/useScrollSpy";
+import { Link } from 'react-router-dom';
 import TextSlider from '../utils/SlidingText';
 import HoverText from '../components/hoverText';
 import mockup from '../images/mockup2.png';
 import AnimatedSection from '../components/animatedSection'
 import Typewriter from '../components/typewriter';
-import Spline from '@splinetool/react-spline';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
-import { faGlobe } from "@fortawesome/free-solid-svg-icons";
+// import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
+import { faGlobe, faCode, faArrowPointer, faPlay, faArrowDown, faGears, faQuestionCircle, faArrowUp, faStop, faLightbulb, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
+import AudioVisualizer from '../components/audioVisualizer';
 
 
 const Homepage: React.FC = () => {
@@ -25,6 +24,11 @@ const Homepage: React.FC = () => {
     const [loaded, setLoaded] = useState(false);
     const [showPopup, setShowPopup] = useState(true); // popup state
     const [fadeIn, setFadeIn] = useState(false); // fade-in state
+
+    const playSound = () => {
+        const audio = new Audio('/path-to-your-audio.mp3');
+        audio.play();
+    };
 
     // Fade-in popup effect
     // useEffect(() => {
@@ -83,7 +87,7 @@ const Homepage: React.FC = () => {
                                         WEBSITE 
                                     </p>
                                     <h2 className='text-4xl text-gray-300 font-semibold'>fitcoachroel.nl</h2>
-                                    <p className='text-xl text-[#636363] mt-2'>                                        
+                                    <p className='text-xl text-[#636363] mt-2'>
                                         <Typewriter 
                                             text="Een coaching-initiatief in Maas & Waal die mensen van alle leeftijden ondersteund met het behalen van fitness-doelen doormiddel van Personal- & Groepstraining" 
                                             speed={15}
@@ -97,31 +101,58 @@ const Homepage: React.FC = () => {
                             </div>
                             </a>
                         </div>
-                        <div className='col-span-1 p-1 border-2 border-transparent transition-all duration-200 hover:border-[#ba974d]'>
-                            {/* <a href='https://www.fitcoachroel.nl'> */}
-                            <div className='bg-dots-pattern w-full h-full border-2 border-gray-700/20'>
-                                <Spline
-                                    scene="https://prod.spline.design/yJZFZsMHU7k0NIFE/scene.splinecode" 
-                                />
-                            </div>
-                            {/* </a> */}
-                        </div>
-                        <div className='col-span-1 p-1 border-2 border-transparent transition-all duration-200 hover:border-[#ba974d]'>
-                            <div className='bg-dots-pattern w-full h-full border-2 border-gray-700/20'>
-                                <div className='m-10'>                                    
-                                    <div className='fixed'>
-                                        <p className='text-gray-300 font-bold'>
-                                            <FontAwesomeIcon icon={faEnvelope} />
-                                            {" "}
-                                            CONTACT
-                                        </p>
-                                        <p>
-                                            Laten we een gesprek beginnen!
-                                        </p>
-                                    </div>
+                        <Link to="/about" className='col-span-1 p-1 border-2 border-transparent transition-all duration-200 hover:border-[#ba974d] block'>
+                            <div className='bg-dots-pattern w-full h-full border-2 border-gray-700/20 relative overflow-hidden cursor-pointer'>
+                                {/* Color transition overlay */}
+                                <div className='absolute inset-0 pointer-events-none'
+                                     style={{
+                                         background: 'linear-gradient(to bottom, rgba(20, 20, 20, 0.3) 0%, transparent 30%, rgba(255, 255, 255, 0.02) 70%, rgba(255, 255, 255, 0.05) 100%)'
+                                     }}>
+                                </div>
+                                <div className='m-10 relative z-10'>
+                                    <p className='text-[#ba974d] font-bold'>
+                                        <FontAwesomeIcon icon={faLightbulb} />
+                                        {" "}
+                                        OVER MIJ
+                                    </p>
+                                    <h2 className='text-4xl text-gray-300 font-semibold'>Meer weten?</h2>
+                                    <p className='text-xl text-[#636363] mt-2'>
+                                        <Typewriter 
+                                            text="Leer mij kennen" 
+                                            speed={30}
+                                            delay={500}
+                                        />
+                                    </p>
                                 </div>
                             </div>
-                        </div>
+                        </Link>
+                        <Link to="/contact" className='col-span-1 p-1 border-2 border-transparent transition-all duration-200 hover:border-[#ba974d] block'>
+                            <div className='bg-dots-pattern w-full h-full border-gray-700/20 relative overflow-hidden flex flex-col cursor-pointer'
+                                 style={{
+                                     backgroundImage: 'url(https://blog.bettyblocks.com/hs-fs/hubfs/unix-blog.jpg?width=1350&name=unix-blog.jpg)',
+                                     backgroundSize: 'cover',
+                                     backgroundPosition: 'left'
+                                 }}>
+                                {/* Dark overlay to improve text visibility */}
+                                <div className='absolute inset-0 bg-black/50 pointer-events-none z-0'></div>
+                                <div className='m-10 relative z-10 mt-auto'>
+                                    <p className='text-[#ba974d] font-bold'>
+                                        <FontAwesomeIcon icon={faEnvelope} />
+                                        {" "}
+                                        CONTACT
+                                    </p>
+                                    <h2 className='text-4xl text-gray-300 font-semibold'>Neem contact op</h2>
+                                    <p className='text-xl text-[#838383] mt-2'>
+                                        {" "}
+                                        <Typewriter 
+                                            text="Laten we een gesprek beginnen!" 
+                                            speed={25}
+                                            delay={500}
+                                        />
+                                    </p>
+                                </div>
+                            </div>
+                        </Link>
                     </div>
                     
                 </div>
