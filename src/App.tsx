@@ -4,10 +4,12 @@ import Homepage from './pages/home.tsx';
 import About from './pages/about.tsx';
 import Contact from './pages/contact.tsx';
 import Footer from './components/footer';
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   return (
     <Router>
+      <Analytics />
       <div className="min-h-screen flex flex-col">
         <main className="flex-1">
           <Routes>
