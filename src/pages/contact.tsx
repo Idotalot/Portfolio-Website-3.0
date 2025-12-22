@@ -18,11 +18,11 @@ const Contact: React.FC = () => {
                 className='text-2xl font-semibold p-4 text-[#636363]'
             />
             <AnimatedSection>
-                <div className='pt-24 mx-auto'>
-                    <div className='w-[64rem] mx-auto'>
+                <div className='md:pt-24 mx-auto'>
+                    <div className='max-w-5xl mx-auto px-4 sm:px-6'>
                         {/* Main heading */}
                         <div className='mb-12'>
-                            <h1 className='text-5xl text-gray-300 font-bold mb-2'>
+                            <h1 className='text-3xl md:text-5xl text-gray-300 font-bold mb-2'>
                                 Neem contact op
                             </h1>
                             <Link to="/" className='inline-flex items-center gap-2 hover:text-gray-300 text-[#636363] font-semibold rounded-lg transition-colors duration-200'>
@@ -110,11 +110,11 @@ const Contact: React.FC = () => {
                                         )}
                                         <button
                                             type="submit"
-                                            disabled={status === 'submitting'}
+                                            disabled={state.submitting}
                                             className='w-full bg-[#ba974d] hover:bg-[#a0853f] disabled:bg-[#636363] disabled:cursor-not-allowed text-white font-semibold py-3 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2'
                                         >
                                             <FontAwesomeIcon icon={faPaperPlane} />
-                                            {status === 'submitting' ? 'Verzenden...' : 'Verzenden'}
+                                            {state.submitting ? 'Verzenden...' : 'Verzenden'}
                                         </button>
                                     </form>
                                 </div>

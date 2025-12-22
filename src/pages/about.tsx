@@ -20,11 +20,11 @@ const About: React.FC = () => {
                 className='text-2xl font-semibold p-4 text-[#636363]'
             />
             <AnimatedSection>
-                <div className='pt-24 mx-auto'>
-                    <div className='w-[64rem] mx-auto'>
+                <div className='md:pt-24 mx-auto'>
+                    <div className='max-w-5xl mx-auto px-4 sm:px-6'>
                         {/* Main heading */}
                         <div className='mb-12'>
-                            <h1 className='text-5xl text-gray-300 font-bold mb-2'>
+                            <h1 className='text-3xl md:text-5xl text-gray-300 font-bold mb-2'>
                                 Over mij
                             </h1>
                             <Link to="/" className='inline-flex items-center gap-2 hover:text-gray-300 text-[#636363] font-semibold rounded-lg transition-colors duration-200'>
@@ -49,11 +49,16 @@ const About: React.FC = () => {
                                             <div>
                                                 <h3 className='text-2xl text-gray-300 font-semibold'>Politie</h3>
                                                 <p className='text-[#636363] mt-1 text-lg'>
-                                                    <Typewriter 
-                                                        text="Software Ontwikkelaar" 
-                                                        speed={30}
-                                                        delay={500}
-                                                    />
+                                                    <span className='hidden lg:block'>
+                                                        <Typewriter 
+                                                            text="Software Ontwikkelaar" 
+                                                            speed={30}
+                                                            delay={500}
+                                                        />
+                                                    </span>
+                                                    <span className='block lg:hidden'>
+                                                        Software Ontwikkelaar
+                                                    </span>
                                                 </p>
                                             </div>
                                         </div>
@@ -83,11 +88,16 @@ const About: React.FC = () => {
                                                 <div>
                                                     <h3 className='text-xl text-gray-300 font-semibold'>Avans Academie</h3>
                                                     <p className='text-[#636363] mt-1 text-lg'>
-                                                        <Typewriter 
-                                                            text="HBO Associate's Degree - Informatica" 
-                                                            speed={30}
-                                                            delay={500}
-                                                        />
+                                                        <span className='hidden lg:block'>
+                                                            <Typewriter 
+                                                                text="HBO Associate's Degree - Informatica" 
+                                                                speed={30}
+                                                                delay={500}
+                                                            />
+                                                        </span>
+                                                        <span className='block lg:hidden'>
+                                                            HBO Associate's Degree - Informatica
+                                                        </span>
                                                     </p>
                                                 </div>
                                             </div>
@@ -109,11 +119,16 @@ const About: React.FC = () => {
                                                 <div>
                                                     <h3 className='text-xl text-gray-300 font-semibold'>Koning Willem 1 College</h3>
                                                     <p className='text-[#636363] mt-1 text-lg'>
-                                                        <Typewriter 
-                                                            text="MBO 4 - Software Developer" 
-                                                            speed={30}
-                                                            delay={500}
-                                                        />
+                                                        <span className='hidden lg:block'>
+                                                            <Typewriter 
+                                                                text="MBO 4 - Software Developer" 
+                                                                speed={30}
+                                                                delay={500}
+                                                            />
+                                                        </span>
+                                                        <span className='block lg:hidden'>
+                                                            MBO 4 - Software Developer
+                                                        </span>
                                                     </p>
                                                 </div>
                                             </div>
