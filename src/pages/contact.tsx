@@ -68,7 +68,7 @@ const Contact: React.FC = () => {
                                             />
                                         </div>
                                         <div>
-                                            <label htmlFor="subject" className='block text-gray-300 mb-2'>Waarover?</label>
+                                            <label htmlFor="subject" className='block text-gray-300 mb-2'>Onderwerp</label>
                                             <select
                                                 id="subject"
                                                 name="subject"
@@ -77,7 +77,7 @@ const Contact: React.FC = () => {
                                                 className='w-full bg-[#1a1a1a] border border-gray-700/50 rounded-lg px-4 py-2 text-gray-300 focus:outline-none focus:border-[#ba974d] transition-colors'
                                                 required
                                             >
-                                                <option value="">Selecteer een onderwerp</option>
+                                                <option value="">Waar gaat het over?</option>
                                                 <option value="project">Project aanvraag</option>
                                                 <option value="job">Werkgelegenheid</option>
                                                 <option value="collaboration">Samenwerking</option>
